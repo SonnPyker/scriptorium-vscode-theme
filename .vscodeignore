@@ -1,0 +1,8 @@
+.git/**
+.gitignore
+.vscode/**
+node_modules/**
+*.vsix
+npm-debug.log
+yarn.lock
+pnpm-lock.yaml

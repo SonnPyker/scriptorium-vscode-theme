@@ -1,0 +1,46 @@
+{
+  "name": "scriptorium-vscode-theme",
+  "displayName": "Scriptorium Theme",
+  "description": "A warm, minimal VS Code theme adapted from ouatis/obsidian-scriptorium.",
+  "version": "0.1.2",
+  "publisher": "local",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "scriptorium",
+    "obsidian",
+    "warm",
+    "writing"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Scriptorium Light",
+        "uiTheme": "vs",
+        "path": "./themes/scriptorium-light-color-theme.json"
+      },
+      {
+        "label": "Scriptorium Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/scriptorium-dark-color-theme.json"
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ouatis/obsidian-scriptorium"
+  },
+  "scripts": {
+    "validate": "node -e \"const fs=require('fs'); ['package.json','themes/scriptorium-light-color-theme.json','themes/scriptorium-dark-color-theme.json'].forEach(f=>JSON.parse(fs.readFileSync(f,'utf8'))); console.log('JSON OK')\"",
+    "package": "vsce package"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "^3.0.0"
+  }
+}
